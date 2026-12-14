@@ -7805,6 +7805,1919 @@
         ]
       }
     ],
+    "14": [
+      {
+        "language": "C",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "Genymobile/scrcpy",
+            "desc": "Display and control your Android device",
+            "stars": 157489,
+            "forks": 14440,
+            "today": 165
+          },
+          {
+            "rank": 2,
+            "repo": "FreeRDP/FreeRDP",
+            "desc": "FreeRDP is a free remote desktop protocol library and clients",
+            "stars": 14170,
+            "forks": 15848,
+            "today": 32
+          },
+          {
+            "rank": 3,
+            "repo": "Gamer92000/echo-dot-assist",
+            "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+            "stars": 2322,
+            "forks": 207,
+            "today": 148
+          },
+          {
+            "rank": 4,
+            "repo": "espressif/esp-drone",
+            "desc": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
+            "stars": 2576,
+            "forks": 581,
+            "today": 54
+          },
+          {
+            "rank": 5,
+            "repo": "iDroid-Project/openiBoot",
+            "desc": "Collaborative development of openiBoot for the iDroid Project",
+            "stars": 477,
+            "forks": 158,
+            "today": 10
+          },
+          {
+            "rank": 6,
+            "repo": "daijro/camoucat",
+            "desc": "🐱 Anti-detect browser based on Mozilla's Firefox",
+            "stars": 14591,
+            "forks": 1316,
+            "today": 168
+          },
+          {
+            "rank": 7,
+            "repo": "henrypp/memreduct",
+            "desc": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+            "stars": 11596,
+            "forks": 656,
+            "today": 14
+          },
+          {
+            "rank": 8,
+            "repo": "rizinorg/rizin",
+            "desc": "UNIX-like reverse engineering framework and command-line toolset.",
+            "stars": 4310,
+            "forks": 782,
+            "today": 7
+          },
+          {
+            "rank": 9,
+            "repo": "X-F1REBALL-X/HearBridge-PS5",
+            "desc": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
+            "stars": 273,
+            "forks": 23,
+            "today": 9
+          },
+          {
+            "rank": 10,
+            "repo": "ish-app/ish",
+            "desc": "Linux shell for iOS",
+            "stars": 20890,
+            "forks": 1674,
+            "today": 8
+          },
+          {
+            "rank": 11,
+            "repo": "brunodev85/winlator",
+            "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+            "stars": 20539,
+            "forks": 2144,
+            "today": 32
+          }
+        ]
+      },
+      {
+        "language": "C++",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "qbittorrent/qBittorrent",
+            "desc": "qBittorrent BitTorrent client",
+            "stars": 42487,
+            "forks": 5103,
+            "today": 40
+          },
+          {
+            "rank": 2,
+            "repo": "hrydgard/ppsspp",
+            "desc": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+            "stars": 15256,
+            "forks": 2992,
+            "today": 42
+          },
+          {
+            "rank": 3,
+            "repo": "RPCS3/rpcs3",
+            "desc": "PlayStation 3 emulator and debugger",
+            "stars": 20632,
+            "forks": 2681,
+            "today": 16
+          },
+          {
+            "rank": 4,
+            "repo": "ClickHouse/ClickHouse",
+            "desc": "ClickHouse® is a real-time analytics database management system",
+            "stars": 51573,
+            "forks": 9442,
+            "today": 29
+          },
+          {
+            "rank": 5,
+            "repo": "AaronFeng753/Waifu2x-Extension-GUI",
+            "desc": "Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x, Real-ESRGAN, Real-CUGAN, RTX Video Super Resolution VSR, SRMD, RealSR, Anime4K, RIFE, IFRNet, CAIN, DAIN, and ACNet.",
+            "stars": 17357,
+            "forks": 1065,
+            "today": 20
+          },
+          {
+            "rank": 6,
+            "repo": "justcallmekoko/ESP32Marauder",
+            "desc": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
+            "stars": 13421,
+            "forks": 1626,
+            "today": 17
+          },
+          {
+            "rank": 7,
+            "repo": "google/or-tools",
+            "desc": "Google's Operations Research tools:",
+            "stars": 14657,
+            "forks": 2602,
+            "today": 54
+          },
+          {
+            "rank": 8,
+            "repo": "NuoRan/GameScrcpy",
+            "desc": "在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.",
+            "stars": 832,
+            "forks": 130,
+            "today": 28
+          },
+          {
+            "rank": 9,
+            "repo": "SunshineStream/Sunshine",
+            "desc": "Self-hosted game stream host for Moonlight.",
+            "stars": 44858,
+            "forks": 2573,
+            "today": 61
+          },
+          {
+            "rank": 10,
+            "repo": "mw00/project-maya",
+            "desc": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
+            "stars": 3967,
+            "forks": 596,
+            "today": 62
+          },
+          {
+            "rank": 11,
+            "repo": "nyosegawa/speech.cpp",
+            "desc": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
+            "stars": 763,
+            "forks": 68,
+            "today": 17
+          },
+          {
+            "rank": 12,
+            "repo": "x64dbg/x64dbg",
+            "desc": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
+            "stars": 50591,
+            "forks": 3002,
+            "today": 23
+          }
+        ]
+      },
+      {
+        "language": "CSS",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "thewhiteh4t/seeker",
+            "desc": "Accurately Locate Smartphones using Social Engineering",
+            "stars": 10466,
+            "forks": 2349,
+            "today": 6
+          },
+          {
+            "rank": 2,
+            "repo": "ZoranPandovski/awesome-testing-tools",
+            "desc": "A curated collection of the best software testing tools for QA, automation, accessibility, performance, API, security, and more.",
+            "stars": 390,
+            "forks": 252,
+            "today": 0
+          },
+          {
+            "rank": 3,
+            "repo": "jerrykuku/luci-theme-argon",
+            "desc": "Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or videos. It also supports automatic and manual switching between light and dark modes.",
+            "stars": 5715,
+            "forks": 954,
+            "today": 7
+          }
+        ]
+      },
+      {
+        "language": "Elixir",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "elixir-lang/elixir",
+            "desc": "Simple from zero to scale",
+            "stars": 26781,
+            "forks": 3609,
+            "today": 7
+          },
+          {
+            "rank": 2,
+            "repo": "tuist/tuist",
+            "desc": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+            "stars": 5882,
+            "forks": 782,
+            "today": 2
+          },
+          {
+            "rank": 3,
+            "repo": "teslamate-org/teslamate",
+            "desc": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
+            "stars": 9400,
+            "forks": 1060,
+            "today": 7
+          },
+          {
+            "rank": 4,
+            "repo": "blockscout/blockscout",
+            "desc": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+            "stars": 4796,
+            "forks": 3238,
+            "today": 1
+          },
+          {
+            "rank": 5,
+            "repo": "Bennettxai/FounderOS",
+            "desc": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+            "stars": 1755,
+            "forks": 468,
+            "today": 8
+          },
+          {
+            "rank": 6,
+            "repo": "swoosh/swoosh",
+            "desc": "Compose, deliver and test your emails easily in Elixir",
+            "stars": 1531,
+            "forks": 279,
+            "today": 0
+          },
+          {
+            "rank": 7,
+            "repo": "firezone/firezone",
+            "desc": "Blazing-fast remote access",
+            "stars": 9223,
+            "forks": 470,
+            "today": 2
+          },
+          {
+            "rank": 8,
+            "repo": "kieraneglin/pinchflat",
+            "desc": "Your next YouTube media manager",
+            "stars": 5500,
+            "forks": 184,
+            "today": 0
+          },
+          {
+            "rank": 9,
+            "repo": "plausible/analytics",
+            "desc": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+            "stars": 30100,
+            "forks": 1971,
+            "today": 12
+          },
+          {
+            "rank": 10,
+            "repo": "livebook-dev/livebook",
+            "desc": "Automate code & data workflows with interactive Elixir notebooks",
+            "stars": 6012,
+            "forks": 542,
+            "today": 3
+          },
+          {
+            "rank": 11,
+            "repo": "supabase/realtime",
+            "desc": "Broadcast, Presence, and Postgres Changes via WebSockets",
+            "stars": 7709,
+            "forks": 498,
+            "today": 2
+          }
+        ]
+      },
+      {
+        "language": "Go",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "abhinavxd/libredesk",
+            "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+            "stars": 4626,
+            "forks": 622,
+            "today": 773
+          },
+          {
+            "rank": 2,
+            "repo": "mikefarah/yq",
+            "desc": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
+            "stars": 16518,
+            "forks": 1905,
+            "today": 14
+          },
+          {
+            "rank": 3,
+            "repo": "vshulcz/deja-vu",
+            "desc": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+            "stars": 1860,
+            "forks": 249,
+            "today": 23
+          },
+          {
+            "rank": 4,
+            "repo": "BaaRai/ARTEX",
+            "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+            "stars": 41003,
+            "forks": 14963,
+            "today": 1170
+          },
+          {
+            "rank": 5,
+            "repo": "sqlc-dev/sqlc",
+            "desc": "Generate type-safe code from SQL",
+            "stars": 18677,
+            "forks": 1228,
+            "today": 12
+          },
+          {
+            "rank": 6,
+            "repo": "mudler/LocalAI",
+            "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+            "stars": 50870,
+            "forks": 4696,
+            "today": 24
+          },
+          {
+            "rank": 7,
+            "repo": "weave-os/router",
+            "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+            "stars": 6468,
+            "forks": 472,
+            "today": 244
+          },
+          {
+            "rank": 8,
+            "repo": "HuskerMinion/techo5",
+            "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+            "stars": 1114,
+            "forks": 197,
+            "today": 18
+          },
+          {
+            "rank": 9,
+            "repo": "moonD4rk/HackBrowserData",
+            "desc": "Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.",
+            "stars": 15034,
+            "forks": 1859,
+            "today": 69
+          },
+          {
+            "rank": 10,
+            "repo": "gotify/server",
+            "desc": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
+            "stars": 16381,
+            "forks": 917,
+            "today": 83
+          },
+          {
+            "rank": 11,
+            "repo": "restic/restic",
+            "desc": "Fast, secure, efficient backup program",
+            "stars": 37932,
+            "forks": 2046,
+            "today": 33
+          },
+          {
+            "rank": 12,
+            "repo": "simulot/immich-go",
+            "desc": "An alternative to the immich-CLI command that doesn't depend on nodejs installation. It tries its best for importing google photos takeout archives.",
+            "stars": 7313,
+            "forks": 295,
+            "today": 4
+          },
+          {
+            "rank": 13,
+            "repo": "prometheus/alertmanager",
+            "desc": "Prometheus Alertmanager",
+            "stars": 8744,
+            "forks": 2540,
+            "today": 4
+          },
+          {
+            "rank": 14,
+            "repo": "d2lang/d2",
+            "desc": "D2 is a modern diagram scripting language that turns text to diagrams.",
+            "stars": 26168,
+            "forks": 810,
+            "today": 23
+          },
+          {
+            "rank": 15,
+            "repo": "go-gitea/gitea",
+            "desc": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+            "stars": 59625,
+            "forks": 7510,
+            "today": 26
+          },
+          {
+            "rank": 16,
+            "repo": "kubeflow/pipelines",
+            "desc": "Machine Learning Pipelines for Kubeflow",
+            "stars": 4285,
+            "forks": 2241,
+            "today": 2
+          },
+          {
+            "rank": 17,
+            "repo": "aldinokemal/go-whatsapp-web-multidevice",
+            "desc": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+            "stars": 5200,
+            "forks": 1278,
+            "today": 5
+          },
+          {
+            "rank": 18,
+            "repo": "OpenListTeam/OpenList",
+            "desc": "A new AList Fork to Anti Trust Crisis",
+            "stars": 26202,
+            "forks": 2553,
+            "today": 26
+          },
+          {
+            "rank": 19,
+            "repo": "sundowndev/phoneinfoga",
+            "desc": "Information gathering framework for phone numbers",
+            "stars": 18883,
+            "forks": 6520,
+            "today": 18
+          },
+          {
+            "rank": 20,
+            "repo": "egoist/mygo",
+            "desc": "Develop desktop apps with native UI or web frontend in Go",
+            "stars": 8387,
+            "forks": 587,
+            "today": 109
+          }
+        ]
+      },
+      {
+        "language": "Haskell",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "simplex-chat/simplex-chat",
+            "desc": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+            "stars": 19900,
+            "forks": 1325,
+            "today": 12
+          },
+          {
+            "rank": 2,
+            "repo": "PostgREST/postgrest",
+            "desc": "REST API for any Postgres database",
+            "stars": 27789,
+            "forks": 1246,
+            "today": 4
+          },
+          {
+            "rank": 3,
+            "repo": "jgm/pandoc",
+            "desc": "Universal markup converter",
+            "stars": 47367,
+            "forks": 4295,
+            "today": 11
+          },
+          {
+            "rank": 4,
+            "repo": "monoscope-tech/monoscope",
+            "desc": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+            "stars": 2221,
+            "forks": 93,
+            "today": 10
+          },
+          {
+            "rank": 5,
+            "repo": "hadolint/hadolint",
+            "desc": "Dockerfile linter, validate inline bash, written in Haskell",
+            "stars": 12576,
+            "forks": 524,
+            "today": 1
+          },
+          {
+            "rank": 6,
+            "repo": "mtolly/onyx",
+            "desc": "Toolkit for converting and building songs for Rock Band, Guitar Hero, Clone Hero, and other similar rhythm games",
+            "stars": 320,
+            "forks": 26,
+            "today": 0
+          },
+          {
+            "rank": 7,
+            "repo": "koalaman/shellcheck",
+            "desc": "ShellCheck, a static analysis tool for shell scripts",
+            "stars": 40456,
+            "forks": 1996,
+            "today": 4
+          },
+          {
+            "rank": 8,
+            "repo": "hledgerorg/hledger",
+            "desc": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
+            "stars": 4861,
+            "forks": 436,
+            "today": 0
+          },
+          {
+            "rank": 9,
+            "repo": "crytic/echidna",
+            "desc": "Ethereum smart contract fuzzer",
+            "stars": 3212,
+            "forks": 445,
+            "today": 0
+          },
+          {
+            "rank": 10,
+            "repo": "haskell/cabal",
+            "desc": "Official upstream development repository for Cabal and cabal-install",
+            "stars": 1756,
+            "forks": 774,
+            "today": 1
+          }
+        ]
+      },
+      {
+        "language": "HTML",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "ossu/computer-science",
+            "desc": "🎓 Path to a free self-taught education in Computer Science!",
+            "stars": 213338,
+            "forks": 26510,
+            "today": 253
+          },
+          {
+            "rank": 2,
+            "repo": "UnderleveledBuilder/awesome-short-drama-skills",
+            "desc": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts",
+            "stars": 3444,
+            "forks": 410,
+            "today": 106
+          },
+          {
+            "rank": 3,
+            "repo": "Unstructured-IO/unstructured",
+            "desc": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+            "stars": 15924,
+            "forks": 1445,
+            "today": 47
+          },
+          {
+            "rank": 4,
+            "repo": "home-assistant/home-assistant.io",
+            "desc": "📘 Home Assistant User documentation",
+            "stars": 10373,
+            "forks": 8918,
+            "today": 7
+          },
+          {
+            "rank": 5,
+            "repo": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
+            "desc": "Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly.",
+            "stars": 1173,
+            "forks": 218,
+            "today": 8
+          },
+          {
+            "rank": 6,
+            "repo": "cathrynlavery/diagram-design",
+            "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+            "stars": 82041,
+            "forks": 5658,
+            "today": 234
+          },
+          {
+            "rank": 7,
+            "repo": "yvoronoy/awesome-english",
+            "desc": "A collection of awesome study resources for learners of English.",
+            "stars": 5134,
+            "forks": 551,
+            "today": 20
+          },
+          {
+            "rank": 8,
+            "repo": "ripienaar/free-for-dev",
+            "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+            "stars": 145535,
+            "forks": 15806,
+            "today": 90
+          }
+        ]
+      },
+      {
+        "language": "Java",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "NationalSecurityAgency/ghidra",
+            "desc": "Ghidra is a software reverse engineering (SRE) framework",
+            "stars": 103017,
+            "forks": 11803,
+            "today": 123
+          },
+          {
+            "rank": 2,
+            "repo": "termux/termux-app",
+            "desc": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+            "stars": 67013,
+            "forks": 8708,
+            "today": 110
+          },
+          {
+            "rank": 3,
+            "repo": "ghorbelhamdi/buddy-android",
+            "desc": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
+            "stars": 504,
+            "forks": 95,
+            "today": 57
+          },
+          {
+            "rank": 4,
+            "repo": "OpenRefine/OpenRefine",
+            "desc": "OpenRefine is a free, open source power tool for working with messy data and improving it",
+            "stars": 12212,
+            "forks": 2237,
+            "today": 22
+          },
+          {
+            "rank": 5,
+            "repo": "microg/GmsCore",
+            "desc": "Free implementation of Play Services",
+            "stars": 15740,
+            "forks": 3451,
+            "today": 22
+          },
+          {
+            "rank": 6,
+            "repo": "hxreborn/morphe-patches",
+            "desc": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+            "stars": 586,
+            "forks": 35,
+            "today": 19
+          },
+          {
+            "rank": 7,
+            "repo": "FCL-Team/FoldCraftLauncher",
+            "desc": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
+            "stars": 5391,
+            "forks": 409,
+            "today": 6
+          },
+          {
+            "rank": 8,
+            "repo": "aleixrodriala/newtube",
+            "desc": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
+            "stars": 1209,
+            "forks": 85,
+            "today": 10
+          },
+          {
+            "rank": 9,
+            "repo": "trinodb/trino",
+            "desc": "Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)",
+            "stars": 13600,
+            "forks": 4139,
+            "today": 7
+          },
+          {
+            "rank": 10,
+            "repo": "TGX-Android/Telegram-X",
+            "desc": "The main repository of Telegram X — official alternative Telegram client for Android.",
+            "stars": 6342,
+            "forks": 1263,
+            "today": 9
+          },
+          {
+            "rank": 11,
+            "repo": "MorpheApp/morphe-patches",
+            "desc": "Morphe Patches",
+            "stars": 5608,
+            "forks": 499,
+            "today": 28
+          },
+          {
+            "rank": 12,
+            "repo": "Leviidev/Husk",
+            "desc": "Run Android on iOS. Natively or Emulated.",
+            "stars": 3774,
+            "forks": 293,
+            "today": 15
+          },
+          {
+            "rank": 13,
+            "repo": "exteraSquad/exteraGram",
+            "desc": "Telegram client based on Android sources with new features",
+            "stars": 2034,
+            "forks": 620,
+            "today": 17
+          },
+          {
+            "rank": 14,
+            "repo": "yuliskov/SmartTube",
+            "desc": "Browse media content with your own rules on Android TV",
+            "stars": 37204,
+            "forks": 2433,
+            "today": 36
+          },
+          {
+            "rank": 15,
+            "repo": "PaperMC/Paper",
+            "desc": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
+            "stars": 12886,
+            "forks": 3576,
+            "today": 5
+          },
+          {
+            "rank": 16,
+            "repo": "GeyserMC/Geyser",
+            "desc": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
+            "stars": 6006,
+            "forks": 995,
+            "today": 1
+          },
+          {
+            "rank": 17,
+            "repo": "AndreyPavlenko/Fermata",
+            "desc": "No description",
+            "stars": 1619,
+            "forks": 269,
+            "today": 4
+          },
+          {
+            "rank": 18,
+            "repo": "PojavLauncherTeam/PojavLauncher",
+            "desc": "A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succeeded by https://github.com/AngelAuraMC/Amethyst-Android",
+            "stars": 9582,
+            "forks": 2795,
+            "today": 3
+          }
+        ]
+      },
+      {
+        "language": "JavaScript",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "mksglu/context-mode",
+            "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+            "stars": 39911,
+            "forks": 2827,
+            "today": 1524
+          },
+          {
+            "rank": 2,
+            "repo": "openai/plugins",
+            "desc": "OpenAI Plugins",
+            "stars": 8756,
+            "forks": 1157,
+            "today": 67
+          },
+          {
+            "rank": 3,
+            "repo": "DietrichGebert/ponytail",
+            "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "stars": 212855,
+            "forks": 12863,
+            "today": 1692
+          },
+          {
+            "rank": 4,
+            "repo": "cloudflare/security-audit-skill",
+            "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+            "stars": 87457,
+            "forks": 6443,
+            "today": 849
+          },
+          {
+            "rank": 5,
+            "repo": "S4YN3X/F_ckCensor",
+            "desc": "Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы",
+            "stars": 482,
+            "forks": 9,
+            "today": 137
+          },
+          {
+            "rank": 6,
+            "repo": "ANDRETRIPOL/OpenGhost",
+            "desc": "Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains.",
+            "stars": 487,
+            "forks": 34,
+            "today": 33
+          },
+          {
+            "rank": 7,
+            "repo": "pacocartones/free-llm-api-hub",
+            "desc": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own docs, and machine-readable. No hype, no dead links.",
+            "stars": 185,
+            "forks": 301,
+            "today": 10
+          },
+          {
+            "rank": 8,
+            "repo": "T-Auto/dsh-ops",
+            "desc": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
+            "stars": 6307,
+            "forks": 245,
+            "today": 60
+          },
+          {
+            "rank": 9,
+            "repo": "addyosmani/agent-skills",
+            "desc": "Production-grade engineering skills for AI coding agents.",
+            "stars": 124685,
+            "forks": 12999,
+            "today": 237
+          },
+          {
+            "rank": 10,
+            "repo": "maillab/cloud-mail",
+            "desc": "An all-in-one email service platform powered by Cloudflare | 基于 Cloudflare 的一站式邮箱服务平台 | Cloudflare Email 邮箱 Mail",
+            "stars": 16947,
+            "forks": 24759,
+            "today": 22
+          },
+          {
+            "rank": 11,
+            "repo": "openwrt/luci",
+            "desc": "LuCI - OpenWrt Configuration Interface",
+            "stars": 8071,
+            "forks": 3091,
+            "today": 22
+          },
+          {
+            "rank": 12,
+            "repo": "tt-a1i/archify",
+            "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "stars": 110013,
+            "forks": 7603,
+            "today": 863
+          }
+        ]
+      },
+      {
+        "language": "Kotlin",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "tiann/KernelSU",
+            "desc": "A Kernel based root solution for Android",
+            "stars": 21965,
+            "forks": 5544,
+            "today": 98
+          },
+          {
+            "rank": 2,
+            "repo": "kushagrasinghx/BitChord",
+            "desc": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+            "stars": 8610,
+            "forks": 1083,
+            "today": 101
+          },
+          {
+            "rank": 3,
+            "repo": "RikkaApps/Shizuku",
+            "desc": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
+            "stars": 36589,
+            "forks": 3999,
+            "today": 157
+          },
+          {
+            "rank": 4,
+            "repo": "agupta07505/SmartIsland",
+            "desc": "Smart Island is a modern, open-source implementation of Android's Dynamic Island experience. It transforms notifications, media playback, incoming calls, timers, charging status, and other live activities into a beautiful floating island with smooth animations and a premium user experience.",
+            "stars": 668,
+            "forks": 91,
+            "today": 7
+          },
+          {
+            "rank": 5,
+            "repo": "samolego/Canta",
+            "desc": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
+            "stars": 8462,
+            "forks": 210,
+            "today": 60
+          },
+          {
+            "rank": 6,
+            "repo": "Ackites/Nrfr",
+            "desc": "🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制",
+            "stars": 10017,
+            "forks": 735,
+            "today": 44
+          },
+          {
+            "rank": 7,
+            "repo": "MorpheApp/morphe-manager",
+            "desc": "Morphe app patcher for Android",
+            "stars": 11589,
+            "forks": 326,
+            "today": 57
+          },
+          {
+            "rank": 8,
+            "repo": "d4rken-org/sdmaid-se",
+            "desc": "SD Maid 2/SE is Android's most thorough cleaning tool.",
+            "stars": 8568,
+            "forks": 858,
+            "today": 58
+          },
+          {
+            "rank": 9,
+            "repo": "Mahmud0808/TeleDrive",
+            "desc": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
+            "stars": 827,
+            "forks": 97,
+            "today": 52
+          },
+          {
+            "rank": 10,
+            "repo": "Cyletix/CyIME",
+            "desc": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
+            "stars": 3104,
+            "forks": 173,
+            "today": 71
+          },
+          {
+            "rank": 11,
+            "repo": "Akshayykadam/PixelBoard",
+            "desc": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
+            "stars": 2142,
+            "forks": 129,
+            "today": 18
+          },
+          {
+            "rank": 12,
+            "repo": "realidkroo/Mochy-Music",
+            "desc": "A modern, cool, sleek music player. made with <3",
+            "stars": 7496,
+            "forks": 268,
+            "today": 405
+          },
+          {
+            "rank": 13,
+            "repo": "Mangi-11/Eta",
+            "desc": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据",
+            "stars": 3618,
+            "forks": 434,
+            "today": 46
+          }
+        ]
+      },
+      {
+        "language": "Lua",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+            "desc": "No description",
+            "stars": 2264,
+            "forks": 876,
+            "today": 66
+          },
+          {
+            "rank": 2,
+            "repo": "bryanthaboi/gen1recomp",
+            "desc": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
+            "stars": 4271,
+            "forks": 384,
+            "today": 9
+          },
+          {
+            "rank": 3,
+            "repo": "koreader/koreader",
+            "desc": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
+            "stars": 31811,
+            "forks": 2100,
+            "today": 27
+          },
+          {
+            "rank": 4,
+            "repo": "folke/tokyonight.nvim",
+            "desc": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
+            "stars": 8422,
+            "forks": 560,
+            "today": 5
+          },
+          {
+            "rank": 5,
+            "repo": "PortsMaster/PortMaster-New",
+            "desc": "New PortMaster repo",
+            "stars": 454,
+            "forks": 307,
+            "today": 3
+          },
+          {
+            "rank": 6,
+            "repo": "stevearc/conform.nvim",
+            "desc": "Lightweight yet powerful formatter plugin for Neovim",
+            "stars": 5594,
+            "forks": 337,
+            "today": 10
+          },
+          {
+            "rank": 7,
+            "repo": "id577/FS25_AdvancedDamageSystem",
+            "desc": "Advanced Damage System mod for Farming Simulator 25",
+            "stars": 366,
+            "forks": 36,
+            "today": 1
+          },
+          {
+            "rank": 8,
+            "repo": "neovim/nvim-lspconfig",
+            "desc": "Quickstart configs for Nvim LSP",
+            "stars": 14026,
+            "forks": 2518,
+            "today": 1
+          },
+          {
+            "rank": 9,
+            "repo": "Flowseal/zapret-discord-youtube",
+            "desc": "No description",
+            "stars": 38064,
+            "forks": 2847,
+            "today": 55
+          },
+          {
+            "rank": 10,
+            "repo": "nvim-telescope/telescope.nvim",
+            "desc": "Find, Filter, Preview, Pick. All lua, all the time.",
+            "stars": 20044,
+            "forks": 983,
+            "today": 11
+          },
+          {
+            "rank": 11,
+            "repo": "rittermod/FS25_RealisticLivestockRM",
+            "desc": "FS25_RealisticLivestock - Ritter version",
+            "stars": 236,
+            "forks": 24,
+            "today": 7
+          },
+          {
+            "rank": 12,
+            "repo": "iDvel/rime-ice",
+            "desc": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
+            "stars": 20688,
+            "forks": 1220,
+            "today": 24
+          },
+          {
+            "rank": 13,
+            "repo": "DeadlyBossMods/DeadlyBossMods",
+            "desc": "The ultimate encounter helper to give you fight info that's easy to process at a glance. DBM aims to focus on what's happening to you, and what YOU need to do about it.",
+            "stars": 284,
+            "forks": 76,
+            "today": 0
+          },
+          {
+            "rank": 14,
+            "repo": "Courseplay/Courseplay_FS25",
+            "desc": "Courseplay for Farming Simulator 2025",
+            "stars": 949,
+            "forks": 97,
+            "today": 0
+          }
+        ]
+      },
+      {
+        "language": "OCaml",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "ocaml/ocaml",
+            "desc": "The core OCaml system: compilers, runtime system, base libraries",
+            "stars": 6683,
+            "forks": 1608,
+            "today": 5
+          },
+          {
+            "rank": 2,
+            "repo": "ocaml/dune",
+            "desc": "A composable build system for OCaml.",
+            "stars": 1952,
+            "forks": 518,
+            "today": 0
+          },
+          {
+            "rank": 3,
+            "repo": "AeneasVerif/aeneas",
+            "desc": "A verification toolchain for Rust programs",
+            "stars": 1466,
+            "forks": 186,
+            "today": 9
+          },
+          {
+            "rank": 4,
+            "repo": "rescript-lang/rescript",
+            "desc": "ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.",
+            "stars": 7493,
+            "forks": 487,
+            "today": 0
+          },
+          {
+            "rank": 5,
+            "repo": "rocq-prover/rocq",
+            "desc": "The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
+            "stars": 5710,
+            "forks": 785,
+            "today": 3
+          },
+          {
+            "rank": 6,
+            "repo": "MinaProtocol/mina",
+            "desc": "Mina is a cryptocurrency protocol with a constant size blockchain, improving scaling while maintaining decentralization and security.",
+            "stars": 2129,
+            "forks": 583,
+            "today": 0
+          },
+          {
+            "rank": 7,
+            "repo": "opengrep/opengrep",
+            "desc": "🔎 Static code analysis engine to find security issues in code.",
+            "stars": 3503,
+            "forks": 308,
+            "today": 5
+          }
+        ]
+      },
+      {
+        "language": "Python",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "openai/skills",
+            "desc": "Skills Catalog for Codex",
+            "stars": 29654,
+            "forks": 2152,
+            "today": 99
+          },
+          {
+            "rank": 2,
+            "repo": "Alishahryar1/free-claude-code",
+            "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+            "stars": 79651,
+            "forks": 12369,
+            "today": 500
+          },
+          {
+            "rank": 3,
+            "repo": "NousResearch/hermes-agent",
+            "desc": "The agent that grows with you",
+            "stars": 272015,
+            "forks": 62542,
+            "today": 676
+          },
+          {
+            "rank": 4,
+            "repo": "shiyu-coder/Kronos",
+            "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+            "stars": 49237,
+            "forks": 8257,
+            "today": 352
+          },
+          {
+            "rank": 5,
+            "repo": "k2-fsa/OmniVoice",
+            "desc": "High-Quality Voice Cloning TTS for 600+ Languages",
+            "stars": 18385,
+            "forks": 2703,
+            "today": 229
+          },
+          {
+            "rank": 6,
+            "repo": "google-research/harness2",
+            "desc": "No description",
+            "stars": 28713,
+            "forks": 2863,
+            "today": 304
+          },
+          {
+            "rank": 7,
+            "repo": "baidu/Unlimited-OCR",
+            "desc": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+            "stars": 33588,
+            "forks": 3649,
+            "today": 54
+          },
+          {
+            "rank": 8,
+            "repo": "Anjok07/ultimatevocalremovergui",
+            "desc": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+            "stars": 27847,
+            "forks": 2157,
+            "today": 50
+          },
+          {
+            "rank": 9,
+            "repo": "MervinPraison/PraisonAI",
+            "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+            "stars": 10463,
+            "forks": 1972,
+            "today": 312
+          },
+          {
+            "rank": 10,
+            "repo": "antoniaci/blackbird",
+            "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+            "stars": 11155,
+            "forks": 1726,
+            "today": 604
+          },
+          {
+            "rank": 11,
+            "repo": "Jakeschincariol/youtube-agent-skill",
+            "desc": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+            "stars": 10011,
+            "forks": 2658,
+            "today": 179
+          },
+          {
+            "rank": 12,
+            "repo": "earthtojake/text-to-cad",
+            "desc": "Design physical products with AI",
+            "stars": 28730,
+            "forks": 2744,
+            "today": 89
+          },
+          {
+            "rank": 13,
+            "repo": "VectifyAI/PageIndex",
+            "desc": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+            "stars": 41273,
+            "forks": 3539,
+            "today": 245
+          },
+          {
+            "rank": 14,
+            "repo": "Shubhamsaboo/awesome-llm-apps",
+            "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+            "stars": 148060,
+            "forks": 21869,
+            "today": 259
+          },
+          {
+            "rank": 15,
+            "repo": "microsoft/TokenEconomizer",
+            "desc": "Experience-Driven Black-Box Cost Control for Coding Agents",
+            "stars": 9106,
+            "forks": 662,
+            "today": 93
+          }
+        ]
+      },
+      {
+        "language": "Rust",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "horizon-rust/horizon",
+            "desc": "Minecraft 26.3 rewritten in Rust.",
+            "stars": 12304,
+            "forks": 2433,
+            "today": 131
+          },
+          {
+            "rank": 2,
+            "repo": "AlexsJones/llmfit",
+            "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+            "stars": 40553,
+            "forks": 2854,
+            "today": 553
+          },
+          {
+            "rank": 3,
+            "repo": "openai/codex",
+            "desc": "Lightweight coding agent that runs in your terminal",
+            "stars": 138418,
+            "forks": 21911,
+            "today": 255
+          },
+          {
+            "rank": 4,
+            "repo": "Ray-lea/Argus",
+            "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+            "stars": 19240,
+            "forks": 637,
+            "today": 2047
+          },
+          {
+            "rank": 5,
+            "repo": "GeorgeXie2333/usque-app",
+            "desc": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+            "stars": 1519,
+            "forks": 238,
+            "today": 152
+          },
+          {
+            "rank": 6,
+            "repo": "cube-js/cube",
+            "desc": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+            "stars": 21397,
+            "forks": 2222,
+            "today": 13
+          },
+          {
+            "rank": 7,
+            "repo": "zed-industries/gpui",
+            "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+            "stars": 6573,
+            "forks": 564,
+            "today": 310
+          },
+          {
+            "rank": 8,
+            "repo": "nautechsystems/nautilus_trader",
+            "desc": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+            "stars": 32311,
+            "forks": 4474,
+            "today": 56
+          }
+        ]
+      },
+      {
+        "language": "Shell",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "msitarzewski/agency-agents",
+            "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+            "stars": 175369,
+            "forks": 28676,
+            "today": 693
+          },
+          {
+            "rank": 2,
+            "repo": "mack-a/v2ray-agent",
+            "desc": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
+            "stars": 22680,
+            "forks": 5559,
+            "today": 31
+          },
+          {
+            "rank": 3,
+            "repo": "termux/termux-packages",
+            "desc": "A package build system for Termux.",
+            "stars": 17582,
+            "forks": 4634,
+            "today": 17
+          },
+          {
+            "rank": 4,
+            "repo": "mattpocock/skills",
+            "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+            "stars": 346814,
+            "forks": 29459,
+            "today": 820
+          },
+          {
+            "rank": 5,
+            "repo": "kunchenguid/firstmate",
+            "desc": "Talk to one agent. Ship with a crew.",
+            "stars": 9634,
+            "forks": 2900,
+            "today": 50
+          },
+          {
+            "rank": 6,
+            "repo": "ophub/amlogic-s9xxx-armbian",
+            "desc": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
+            "stars": 10452,
+            "forks": 3322,
+            "today": 7
+          },
+          {
+            "rank": 7,
+            "repo": "community-scripts/ProxmoxVE",
+            "desc": "Proxmox VE Helper-Scripts (Community Edition)",
+            "stars": 30310,
+            "forks": 2980,
+            "today": 13
+          },
+          {
+            "rank": 8,
+            "repo": "jqssun/android-titanium-browser",
+            "desc": "Secure open-source Android browser with support for extensions",
+            "stars": 3472,
+            "forks": 216,
+            "today": 31
+          },
+          {
+            "rank": 9,
+            "repo": "themactep/thingino-firmware",
+            "desc": "Open-source firmware for Ingenic SoC IP cameras",
+            "stars": 2433,
+            "forks": 413,
+            "today": 3
+          },
+          {
+            "rank": 10,
+            "repo": "nyldn/claude-octopus",
+            "desc": "Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.",
+            "stars": 4570,
+            "forks": 424,
+            "today": 5
+          },
+          {
+            "rank": 11,
+            "repo": "omacom/omarchy-pkgs",
+            "desc": "No description",
+            "stars": 180,
+            "forks": 668,
+            "today": 2
+          },
+          {
+            "rank": 12,
+            "repo": "hestiacp/hestiacp",
+            "desc": "Hestia Control Panel | A lightweight and powerful control panel for the modern web.",
+            "stars": 4628,
+            "forks": 983,
+            "today": 4
+          },
+          {
+            "rank": 13,
+            "repo": "InfinityLoop1308/PipePipe",
+            "desc": "An open-source Android app to let you browse YouTube and other services freely.",
+            "stars": 7461,
+            "forks": 283,
+            "today": 15
+          },
+          {
+            "rank": 14,
+            "repo": "rockerBOO/awesome-neovim",
+            "desc": "Collections of awesome neovim plugins.",
+            "stars": 21668,
+            "forks": 1115,
+            "today": 2
+          },
+          {
+            "rank": 15,
+            "repo": "hq450/fancyss",
+            "desc": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
+            "stars": 13874,
+            "forks": 3236,
+            "today": 5
+          },
+          {
+            "rank": 16,
+            "repo": "kejilion/sh",
+            "desc": "KEJILION.SH 一款全功能的Linux管理脚本！An all-in-one Linux management script!",
+            "stars": 3613,
+            "forks": 1080,
+            "today": 2
+          }
+        ]
+      },
+      {
+        "language": "Svelte",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "Bittu5134/LOTM-Reader",
+            "desc": "A community driven webnovel reader built with Svelte, with offline caching and a tons of optimizations. Built to be faster and cleaner than what was out there.",
+            "stars": 177,
+            "forks": 61,
+            "today": 2
+          },
+          {
+            "rank": 2,
+            "repo": "open-webui/open-webui",
+            "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+            "stars": 161035,
+            "forks": 23339,
+            "today": 88
+          },
+          {
+            "rank": 3,
+            "repo": "livrasand/Updainium",
+            "desc": "Install and update desktop apps directly from their official releases.",
+            "stars": 98,
+            "forks": 5,
+            "today": 3
+          },
+          {
+            "rank": 4,
+            "repo": "imputnet/cobalt",
+            "desc": "best way to save what you love",
+            "stars": 47950,
+            "forks": 4341,
+            "today": 20
+          },
+          {
+            "rank": 5,
+            "repo": "mylofi/lofi.so",
+            "desc": "Home for Sync and Local-first",
+            "stars": 27,
+            "forks": 84,
+            "today": 0
+          },
+          {
+            "rank": 6,
+            "repo": "ReVanced/revanced-website",
+            "desc": "🌐 Website for ReVanced",
+            "stars": 489,
+            "forks": 61,
+            "today": 0
+          },
+          {
+            "rank": 7,
+            "repo": "open-webui/desktop",
+            "desc": "Open WebUI Desktop 🌐",
+            "stars": 3383,
+            "forks": 309,
+            "today": 8
+          }
+        ]
+      },
+      {
+        "language": "TypeScript",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "heygen-com/hyperframes",
+            "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+            "stars": 102739,
+            "forks": 9750,
+            "today": 2731
+          },
+          {
+            "rank": 2,
+            "repo": "twobirdsfly/Hentai-Park",
+            "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+            "stars": 14084,
+            "forks": 1832,
+            "today": 3388
+          },
+          {
+            "rank": 3,
+            "repo": "KeygraphHQ/shannon",
+            "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+            "stars": 53795,
+            "forks": 6550,
+            "today": 672
+          },
+          {
+            "rank": 4,
+            "repo": "paperclipai/paperclip",
+            "desc": "The open-source app everyone uses to manage agents at work",
+            "stars": 121776,
+            "forks": 20345,
+            "today": 352
+          },
+          {
+            "rank": 5,
+            "repo": "koala73/worldmonitor",
+            "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+            "stars": 94638,
+            "forks": 15015,
+            "today": 852
+          },
+          {
+            "rank": 6,
+            "repo": "bookorbit/bookorbit",
+            "desc": "BookOrbit: Your Reading Space",
+            "stars": 7966,
+            "forks": 592,
+            "today": 256
+          },
+          {
+            "rank": 7,
+            "repo": "CopilotKit/OpenBot",
+            "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+            "stars": 15749,
+            "forks": 2237,
+            "today": 283
+          },
+          {
+            "rank": 8,
+            "repo": "arjun988/blender-skills",
+            "desc": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+            "stars": 7659,
+            "forks": 658,
+            "today": 317
+          },
+          {
+            "rank": 9,
+            "repo": "nexmoe/VidBee",
+            "desc": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
+            "stars": 11328,
+            "forks": 881,
+            "today": 28
+          },
+          {
+            "rank": 10,
+            "repo": "Marker-Inc-Korea/AutoRAG",
+            "desc": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+            "stars": 6984,
+            "forks": 604,
+            "today": 177
+          },
+          {
+            "rank": 11,
+            "repo": "spin311/epic-free-games-claim",
+            "desc": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+            "stars": 1692,
+            "forks": 84,
+            "today": 374
+          },
+          {
+            "rank": 12,
+            "repo": "callstack/agent-device",
+            "desc": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+            "stars": 5723,
+            "forks": 458,
+            "today": 13
+          },
+          {
+            "rank": 13,
+            "repo": "chthollyphile/folia-major",
+            "desc": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
+            "stars": 14551,
+            "forks": 1542,
+            "today": 59
+          },
+          {
+            "rank": 14,
+            "repo": "lobehub/lobehub",
+            "desc": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+            "stars": 86666,
+            "forks": 16422,
+            "today": 45
+          },
+          {
+            "rank": 15,
+            "repo": "koush/scrypted",
+            "desc": "Scrypted is a high performance video integration and automation platform",
+            "stars": 6209,
+            "forks": 457,
+            "today": 111
+          },
+          {
+            "rank": 16,
+            "repo": "tashfeenahmed/freellmapi",
+            "desc": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+            "stars": 65408,
+            "forks": 9801,
+            "today": 366
+          },
+          {
+            "rank": 17,
+            "repo": "millida/launcher",
+            "desc": "Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic Java, skins, friends. Open source, Tauri 2 + React.",
+            "stars": 1151,
+            "forks": 39,
+            "today": 16
+          },
+          {
+            "rank": 18,
+            "repo": "immich-app/immich",
+            "desc": "High performance self-hosted photo and video management solution.",
+            "stars": 121397,
+            "forks": 7865,
+            "today": 84
+          },
+          {
+            "rank": 19,
+            "repo": "franciscoBSalgueiro/en-croissant",
+            "desc": "The Ultimate Chess Toolkit",
+            "stars": 2127,
+            "forks": 401,
+            "today": 7
+          }
+        ]
+      },
+      {
+        "language": "Vue",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "RikkaApps/websites",
+            "desc": "Websites for Rikka apps.",
+            "stars": 488,
+            "forks": 80679,
+            "today": 3
+          },
+          {
+            "rank": 2,
+            "repo": "zyronon/TypeWords",
+            "desc": "Practice English, one strike, one step forward",
+            "stars": 12611,
+            "forks": 1529,
+            "today": 22
+          },
+          {
+            "rank": 3,
+            "repo": "FreeTubeApp/FreeTube",
+            "desc": "An Open Source YouTube app for privacy",
+            "stars": 22704,
+            "forks": 1642,
+            "today": 16
+          },
+          {
+            "rank": 4,
+            "repo": "fluidd-core/fluidd",
+            "desc": "Fluidd, the klipper UI.",
+            "stars": 1861,
+            "forks": 635,
+            "today": 1
+          },
+          {
+            "rank": 5,
+            "repo": "tranxuanthang/lrcget",
+            "desc": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
+            "stars": 3466,
+            "forks": 134,
+            "today": 7
+          },
+          {
+            "rank": 6,
+            "repo": "CorentinTh/it-tools",
+            "desc": "Collection of handy online tools for developers, with great UX.",
+            "stars": 41494,
+            "forks": 5642,
+            "today": 10
+          },
+          {
+            "rank": 7,
+            "repo": "1sdv/TripStar",
+            "desc": "TripStar 是一个创新的 AI 文旅智能体应用，致力于打造多智能体协作文旅规划平台，有别于传统的旅游攻略网站，本项目的创新模式更像是一位经验丰富的人类旅行管家一样，自动搜索小红书旅行信息、查询天气、精选酒店并在地图上规划最优景点路线，快速生成旅游攻略路书。",
+            "stars": 2642,
+            "forks": 315,
+            "today": 3
+          },
+          {
+            "rank": 8,
+            "repo": "ruxailab/RUXAILAB",
+            "desc": "RUXAILAB - The Remote User eXperience Artificial Intelligence LAB",
+            "stars": 199,
+            "forks": 406,
+            "today": 1
+          },
+          {
+            "rank": 9,
+            "repo": "leejet/sdcpp-webui",
+            "desc": "A lightweight web ui for the stable-diffusion.cpp",
+            "stars": 24,
+            "forks": 26,
+            "today": 2
+          },
+          {
+            "rank": 10,
+            "repo": "docmirror/dev-sidecar",
+            "desc": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
+            "stars": 25460,
+            "forks": 3087,
+            "today": 16
+          },
+          {
+            "rank": 11,
+            "repo": "wrapper-offline/wrapper-offline",
+            "desc": "A project with the purpose of providing a way to use the Legacy Video Maker from GoAnimate / Vyond.",
+            "stars": 317,
+            "forks": 372,
+            "today": 0
+          },
+          {
+            "rank": 12,
+            "repo": "markterence/discord-quest-completer",
+            "desc": "A Windows desktop application to complete quests on Discord without installing the full actual games.",
+            "stars": 1039,
+            "forks": 101,
+            "today": 4
+          },
+          {
+            "rank": 13,
+            "repo": "Smaug6739/Alexandrie",
+            "desc": "📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.",
+            "stars": 4014,
+            "forks": 305,
+            "today": 2
+          },
+          {
+            "rank": 14,
+            "repo": "wu529778790/panhub.shenzjd.com",
+            "desc": "PanHub 网盘聚合搜索 · Netdisk Search Aggregator。一个搜索框聚合夸克/阿里云盘/百度/115/迅雷等网盘资源，多源聚合去重、智能排序、插件熔断隔离。零数据库轻量部署，支持 Docker / Vercel / Cloudflare。Aggregate netdisk links into one search.",
+            "stars": 1944,
+            "forks": 767,
+            "today": 7
+          }
+        ]
+      },
+      {
+        "language": "Zig",
+        "repos": [
+          {
+            "rank": 1,
+            "repo": "ddalcu/mlx-serve",
+            "desc": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
+            "stars": 2882,
+            "forks": 326,
+            "today": 24
+          },
+          {
+            "rank": 2,
+            "repo": "ghostty-org/ghostty",
+            "desc": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+            "stars": 65230,
+            "forks": 4063,
+            "today": 46
+          },
+          {
+            "rank": 3,
+            "repo": "vercel-labs/fx",
+            "desc": "Unix like coding agent",
+            "stars": 4337,
+            "forks": 506,
+            "today": 8
+          },
+          {
+            "rank": 4,
+            "repo": "tigerbeetle/tigerbeetle",
+            "desc": "The financial transactions database designed for mission critical safety and performance.",
+            "stars": 17697,
+            "forks": 958,
+            "today": 13
+          },
+          {
+            "rank": 5,
+            "repo": "roc-lang/roc",
+            "desc": "A fast, friendly, functional language.",
+            "stars": 6356,
+            "forks": 439,
+            "today": 1
+          },
+          {
+            "rank": 6,
+            "repo": "ziglang/zig",
+            "desc": "Moved to Codeberg",
+            "stars": 43556,
+            "forks": 3079,
+            "today": 12
+          },
+          {
+            "rank": 7,
+            "repo": "ashhart/TensorFold",
+            "desc": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+            "stars": 2748,
+            "forks": 590,
+            "today": 15
+          },
+          {
+            "rank": 8,
+            "repo": "lightpanda-io/browser",
+            "desc": "Lightpanda: the headless browser designed for AI and automation",
+            "stars": 43193,
+            "forks": 2197,
+            "today": 28
+          },
+          {
+            "rank": 9,
+            "repo": "zigtools/zls",
+            "desc": "A language server for Zig supporting developers with features like autocomplete and goto definition",
+            "stars": 5500,
+            "forks": 487,
+            "today": 6
+          }
+        ]
+      }
+    ],
     "01": [
       {
         "language": "C",
